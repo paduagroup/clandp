@@ -1,4 +1,4 @@
-# il.ff, version 2026/10/09
+# il.ff, version 2026/12/02
 # CL&P molecular force field for ionic liquids
 # J.N. Canongia Lopes, Agilio Padua
 # contributors: K. Shimizu, A. Podgorsek, F. Hammami, L. Gontrani, M. Mishra,
@@ -108,7 +108,10 @@ C3O   CT   12.011   0.11   lj    3.50   0.27614
 HY    HC    1.008   0.03   lj    2.50   0.12552
 OY    OY   15.999  -0.40   lj    2.90   0.58576
 # ether chain on ammonium, pyrrolidinium
+# also ether chain on imidazolium N with 1 linking C
 COM   CT   12.011   0.210  lj    3.50   0.27614
+# ether chain on imidazolium C2 with 1 linking C
+CRO   CT   12.011   0.120  lj    3.50   0.27614
 # ether with OH
 COB   CT   12.011   0.205  lj    3.50   0.27614
 # lithium cation Aqvist
@@ -339,6 +342,8 @@ CT  CT  PT   harm   115.2   509.1
 CT  CT  OY   harm   109.5   418.4
 HC  CT  OY   harm   109.5   292.9
 CT  OY  CT   harm   109.5   502.1
+NA  CT  OY   harm   109.5   418.4
+CR  CT  OY   harm   109.5   418.4
 # hydroxyl JACS 118(1996)11225, JPC 100(1996)18010
 CT  CT  OH   harm   109.5   418.4
 HC  CT  OH   harm   109.5   292.9
@@ -493,6 +498,12 @@ OY  CT  CT  OY   opls   -2.3012    0.0000    0.0000    0.0000
 CT  OY  CT  HC   opls    0.0000    0.0000    3.1798    0.0000
 HC  CT  CT  OY   opls    0.0000    0.0000    1.9581    0.0000
 OY  CT  CT  OH   opls   18.0707    0.0000    0.0000    0.0000
+NA  CT  OY  CT   opls   -2.0920   -6.2760    4.1840    0.0000
+CR  CT  OY  CT   opls    2.7196   -1.0460    2.8033    0.0000
+# our calculation for ether close to imidazolium
+NA  CR  CT  OY   opls    0.0000   -2.1756    0.0000    0.0000
+CR  NA  CT  OY   opls   -4.4306   -6.9277    3.0543    0.0000
+CW  NA  CT  OY   opls    0.0000    0.0000    0.0000    0.0000
 # alkoxy phosphonium: unpublished
 OY  CT  CT  PT    opls -16.8287    1.8080    1.3519   -2.6634
 # hydroxyl JACS 118 (1996) 11225; AMBER98 (OCCO) 117 (1995) 5179
