@@ -1,4 +1,4 @@
-# il.ff, version 2026/11/19
+# il.ff, version 2026/12/17
 # CL&P molecular force field for ionic liquids
 # J.N. Canongia Lopes, Agilio Padua
 # contributors: K. Shimizu, A. Podgorsek, F. Hammami, L. Gontrani, M. Mishra,
@@ -113,6 +113,8 @@ COM   CT   12.011   0.210  lj    3.50   0.27614
 COB   CT   12.011   0.205  lj    3.50   0.27614
 # Carbon connecting N and ether O (OY-CTNO-NA) in imidazolium side chain
 CTNO  CT   12.011   0.16   lj    3.50   0.27614
+# Carbon connecting CR and ether O (OY-CRNO-CR) in imidazolium side chain
+CRNO  CT   12.011   0.07   lj    3.50   0.27614
 # Second carbon connecting ether O (OY-CSNO-C1A-NA) in imidazolium side chain
 CSNO  CT   12.011   0.27   lj    3.50   0.27614
 # lithium cation Aqvist
@@ -343,8 +345,9 @@ CT  CT  PT   harm   115.2   509.1
 CT  CT  OY   harm   109.5   418.4
 HC  CT  OY   harm   109.5   292.9
 CT  OY  CT   harm   109.5   502.1
-# Imidazolium with ether side chain
+# Imidazolium with ether side chain, own fit
 NA  CT  OY   harm   110.0   913.9
+CR  CT  OY   harm   109.0   794.9
 # hydroxyl JACS 118(1996)11225, JPC 100(1996)18010
 CT  CT  OH   harm   109.5   418.4
 HC  CT  OH   harm   109.5   292.9
@@ -445,6 +448,12 @@ CW  NA  CT  CT   opls   -7.1535    6.1064    0.7939    0.0000
 CR  NA  CT  CT   opls   -5.2691    0.0000    0.0000    0.0000
 NA  CT  CT  CT   opls   -7.4797    3.1642   -1.2026    0.0000
 NA  CT  CT  HC   opls    0.0000    0.0000    0.3670    0.0000
+CT  OY  CT  NA   opls   -2.0920   -6.2760    0.0000    0.0000
+CR  CT  OY  CT   opls    2.7196   -1.0460    2.8033    0.0000
+# ether chain on imidazolium, own fit
+CT  OY  CT  NA   opls    0.0000   -1.7427    0.0000    0.0000
+OY  CT  NA  CR   opls   -3.1702   -7.2779    2.4387    0.0000
+OY  CT  NA  CW   opls    0.0000    0.0000    0.0000    0.0000
 # alkylimidazolium JPCB 110 (2006) 19586
 HA  NA  CR  NA   opls    0.0000   19.4600    0.0000    0.0000
 HA  NA  CR  HA   opls    0.0000   19.4600    0.0000    0.0000
@@ -454,10 +463,6 @@ HA  NA  CW  HA   opls    0.0000   12.5500    0.0000    0.0000
 CW  NA  CR  CT   opls    0.0000   19.4600    0.0000    0.0000
 CT  NA  CR  CT   opls    0.0000   19.4600    0.0000    0.0000
 NA  CR  CT  HC   opls    0.0000    0.0000    0.0000    0.0000
-# ether chain on imidazolium
-CT  OY  CT  NA   opls   -11.9155  -9.3456    1.5335    0.0000
-OY  CT  NA  CR   opls    0.0000    0.0000    0.0000    0.0000
-OY  CT  NA  CW   opls    0.0000    0.0000    0.0000    0.0000
 # benzylimidazolium AMBER wildcards
 # NA  CT  CA  CA   opls    0.0000    0.0000    0.0000    0.0000
 # CA  CT  NA  CR   opls    0.0000    0.0000    0.0000    0.0000
