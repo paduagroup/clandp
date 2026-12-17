@@ -452,12 +452,6 @@ CW  NA  CT  CT   opls   -7.1535    6.1064    0.7939    0.0000
 CR  NA  CT  CT   opls   -5.2691    0.0000    0.0000    0.0000
 NA  CT  CT  CT   opls   -7.4797    3.1642   -1.2026    0.0000
 NA  CT  CT  HC   opls    0.0000    0.0000    0.3670    0.0000
-CT  OY  CT  NA   opls   -2.0920   -6.2760    0.0000    0.0000
-CR  CT  OY  CT   opls    2.7196   -1.0460    2.8033    0.0000
-# ether chain on imidazolium, own fit
-CT  OY  CT  NA   opls    0.0000   -1.7427    0.0000    0.0000
-OY  CT  NA  CR   opls   -3.1702   -7.2779    2.4387    0.0000
-OY  CT  NA  CW   opls    0.0000    0.0000    0.0000    0.0000
 # alkylimidazolium JPCB 110 (2006) 19586
 HA  NA  CR  NA   opls    0.0000   19.4600    0.0000    0.0000
 HA  NA  CR  HA   opls    0.0000   19.4600    0.0000    0.0000
@@ -515,9 +509,9 @@ OY  CT  CT  OH   opls   18.0707    0.0000    0.0000    0.0000
 NA  CT  OY  CT   opls   -2.0920   -6.2760    4.1840    0.0000
 CR  CT  OY  CT   opls    2.7196   -1.0460    2.8033    0.0000
 # our calculation for ether close to imidazolium
-NA  CR  CT  OY   opls    0.0000   -2.1756    0.0000    0.0000
-CR  NA  CT  OY   opls   -4.4306   -6.9277    3.0543    0.0000
-CW  NA  CT  OY   opls    0.0000    0.0000    0.0000    0.0000
+OY  CT  CR  NA   opls    0.0000   -1.7427    0.0000    0.0000
+OY  CT  NA  CR   opls   -3.1702   -7.2779    2.4387    0.0000
+OY  CT  NA  CW   opls    0.0000    0.0000    0.0000    0.0000
 # alkoxy phosphonium: unpublished
 OY  CT  CT  PT    opls -16.8287    1.8080    1.3519   -2.6634
 # hydroxyl JACS 118 (1996) 11225; AMBER98 (OCCO) 117 (1995) 5179
